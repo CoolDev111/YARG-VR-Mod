@@ -1,5 +1,9 @@
 # YARG-VR - !Discontinued!
 
+**Discontinuation notice** 
+<br>Because this project is now discontinued, you may fork and do whatever you please with this mod.
+<br>Whether that may mean continuing on, progressing, patching, etc.
+
 **Play** [**YARG**](https://yarg.in) **(Yet Another Rhythm Game) in VR — with SteamVR (OpenVR) + MelonLoader,
 by touching nothing but the game's cameras.**
 
